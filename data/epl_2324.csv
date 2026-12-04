@@ -1,0 +1,381 @@
+HomeTeam,AwayTeam,FTHG,FTAG,FTR,HS,AS,HST,AST,HF,AF,HC,AC,HY,AY,HR,AR
+Man City,Arsenal,4,1,H,18,15,5,4,9,9,2,6,1,0,0,1
+Man City,Liverpool,3,2,H,18,10,5,5,11,10,4,4,1,2,0,0
+Man City,Aston Villa,3,6,A,14,5,6,0,6,9,4,4,1,2,0,0
+Man City,Tottenham,0,4,A,15,9,6,5,9,11,4,2,3,0,0,0
+Man City,Chelsea,5,1,H,13,12,6,4,9,7,4,4,0,1,0,1
+Man City,Newcastle,5,4,H,16,7,8,1,3,13,5,3,2,2,0,0
+Man City,Man United,4,1,H,17,14,6,5,10,8,7,4,1,2,1,0
+Man City,West Ham,1,2,A,18,6,3,2,7,13,4,5,1,1,0,0
+Man City,Crystal Palace,4,2,H,18,8,4,0,12,12,6,3,1,0,0,0
+Man City,Brighton,2,0,H,18,4,8,4,13,9,5,1,4,0,0,1
+Man City,Bournemouth,1,2,A,18,9,6,6,10,20,7,1,1,1,0,0
+Man City,Fulham,4,5,A,20,6,5,1,13,12,7,5,0,2,0,0
+Man City,Wolves,5,1,H,18,7,6,4,15,12,8,4,3,0,0,0
+Man City,Everton,1,1,D,19,2,6,2,11,8,5,3,1,0,0,0
+Man City,Brentford,3,2,H,15,10,4,3,12,14,4,2,0,1,0,0
+Man City,Nottm Forest,4,2,H,15,2,5,2,10,9,4,2,1,2,0,0
+Man City,Luton Town,2,2,D,18,3,6,0,11,13,8,0,3,3,0,0
+Man City,Burnley,0,0,D,18,3,6,0,9,14,6,0,4,1,0,0
+Man City,Sheffield United,3,1,H,22,3,7,1,11,14,5,3,2,1,0,0
+Arsenal,Man City,6,5,H,13,13,0,8,10,14,6,7,0,0,0,0
+Arsenal,Liverpool,1,2,A,11,8,2,2,11,16,6,4,0,1,0,0
+Arsenal,Aston Villa,1,0,H,16,8,7,5,10,13,6,3,2,1,0,0
+Arsenal,Tottenham,3,4,A,22,8,10,3,17,9,4,3,1,1,0,0
+Arsenal,Chelsea,5,1,H,11,14,6,4,5,16,5,5,1,0,0,0
+Arsenal,Newcastle,8,1,H,16,10,7,1,6,15,5,2,3,3,0,0
+Arsenal,Man United,0,0,D,17,11,4,5,14,6,3,0,2,4,0,0
+Arsenal,West Ham,0,2,A,16,7,1,2,7,14,6,1,0,2,0,0
+Arsenal,Crystal Palace,1,0,H,13,4,2,1,11,5,5,2,2,2,0,0
+Arsenal,Brighton,3,1,H,22,7,7,0,13,9,5,4,1,2,0,0
+Arsenal,Bournemouth,1,0,H,12,5,3,1,11,14,7,3,1,3,0,0
+Arsenal,Fulham,0,1,A,18,13,4,5,9,10,4,1,0,1,0,0
+Arsenal,Wolves,3,3,D,13,4,5,1,17,16,6,1,0,1,0,0
+Arsenal,Everton,1,0,H,11,8,1,3,19,7,5,1,0,0,0,0
+Arsenal,Brentford,3,3,D,10,4,4,1,12,16,5,3,1,0,0,1
+Arsenal,Nottm Forest,1,2,A,15,8,5,5,8,5,7,0,1,4,0,0
+Arsenal,Luton Town,0,2,A,16,4,7,4,11,12,4,0,1,0,0,0
+Arsenal,Burnley,3,1,H,19,3,6,0,13,14,7,3,1,1,0,0
+Arsenal,Sheffield United,2,2,D,16,12,5,4,16,13,5,2,0,2,0,0
+Liverpool,Man City,6,3,H,10,18,3,5,7,7,6,5,1,2,0,0
+Liverpool,Arsenal,2,3,A,21,15,7,3,18,12,5,4,1,1,0,0
+Liverpool,Aston Villa,0,2,A,15,15,0,7,14,5,4,3,3,2,0,0
+Liverpool,Tottenham,2,0,H,13,8,5,2,12,8,4,3,1,4,0,0
+Liverpool,Chelsea,2,0,H,16,5,7,1,9,15,4,1,1,2,0,0
+Liverpool,Newcastle,4,4,D,22,11,7,3,7,12,3,4,3,0,0,0
+Liverpool,Man United,0,4,A,10,3,2,1,12,9,5,1,1,1,0,0
+Liverpool,West Ham,2,3,A,17,3,6,0,5,14,4,3,0,3,0,0
+Liverpool,Crystal Palace,3,0,H,10,9,1,2,14,12,6,3,3,1,0,0
+Liverpool,Brighton,2,2,D,18,8,7,2,14,11,4,4,1,1,0,0
+Liverpool,Bournemouth,0,0,D,12,11,4,4,12,6,4,4,3,0,0,0
+Liverpool,Fulham,1,5,A,14,12,9,3,9,16,7,2,1,1,0,0
+Liverpool,Wolves,1,0,H,10,2,1,2,10,9,8,1,0,3,1,0
+Liverpool,Everton,2,0,H,13,4,3,3,15,10,4,3,1,1,0,0
+Liverpool,Brentford,2,1,H,17,10,4,3,5,8,6,1,1,1,0,0
+Liverpool,Nottm Forest,0,2,A,19,6,9,0,6,13,5,2,5,3,0,0
+Liverpool,Luton Town,2,1,H,19,3,7,0,11,15,5,2,1,3,0,0
+Liverpool,Burnley,3,2,H,16,6,5,1,9,12,2,3,1,4,0,0
+Liverpool,Sheffield United,1,0,H,15,2,7,2,5,10,3,1,2,0,0,0
+Aston Villa,Man City,4,3,H,8,11,2,4,10,13,2,7,3,6,0,0
+Aston Villa,Arsenal,0,4,A,14,10,2,2,8,11,2,5,2,0,0,0
+Aston Villa,Liverpool,0,2,A,16,9,6,4,10,10,4,4,1,3,0,0
+Aston Villa,Tottenham,0,1,A,12,8,2,2,16,13,3,5,0,0,0,0
+Aston Villa,Chelsea,2,1,H,18,10,7,4,9,15,4,5,3,1,0,0
+Aston Villa,Newcastle,0,0,D,10,7,5,4,19,11,3,4,3,1,1,0
+Aston Villa,Man United,0,0,D,16,7,7,4,5,9,2,6,4,1,1,0
+Aston Villa,West Ham,1,2,A,14,5,5,1,6,11,4,4,1,1,0,0
+Aston Villa,Crystal Palace,2,1,H,11,7,4,3,11,8,6,1,1,2,0,0
+Aston Villa,Brighton,0,0,D,15,12,8,4,12,15,4,3,0,1,0,0
+Aston Villa,Bournemouth,2,0,H,15,7,5,0,13,13,6,0,2,0,0,0
+Aston Villa,Fulham,1,0,H,14,6,7,1,12,9,4,6,3,3,0,0
+Aston Villa,Wolves,2,0,H,16,5,6,4,12,13,2,1,4,1,0,0
+Aston Villa,Everton,1,0,H,9,2,1,2,6,11,2,1,0,3,0,0
+Aston Villa,Brentford,2,1,H,9,2,6,0,17,14,5,3,2,1,0,0
+Aston Villa,Nottm Forest,2,1,H,12,7,4,0,8,9,6,1,1,2,0,0
+Aston Villa,Luton Town,1,0,H,10,7,7,2,11,9,6,2,1,5,0,0
+Aston Villa,Burnley,0,1,A,9,2,1,2,10,15,3,2,2,1,0,0
+Aston Villa,Sheffield United,1,0,H,13,4,6,4,9,7,4,5,1,2,0,0
+Tottenham,Man City,4,2,H,9,11,2,3,8,12,3,6,3,1,0,0
+Tottenham,Arsenal,6,2,H,10,14,1,5,15,11,6,3,2,1,0,0
+Tottenham,Liverpool,6,1,H,14,14,3,3,8,11,4,6,1,2,0,0
+Tottenham,Aston Villa,4,1,H,11,13,5,5,9,11,2,3,3,1,0,0
+Tottenham,Chelsea,5,1,H,12,6,5,2,5,10,0,4,0,1,0,0
+Tottenham,Newcastle,2,0,H,12,13,4,4,9,11,4,3,4,2,0,0
+Tottenham,Man United,0,2,A,9,2,4,2,9,4,3,3,1,0,0,0
+Tottenham,West Ham,2,2,D,7,14,0,4,14,9,1,2,1,5,0,0
+Tottenham,Crystal Palace,1,1,D,13,9,7,5,11,14,3,2,1,3,0,0
+Tottenham,Brighton,0,1,A,9,5,5,0,7,13,6,4,1,0,0,0
+Tottenham,Bournemouth,2,1,H,12,6,7,3,12,18,3,4,5,0,0,0
+Tottenham,Fulham,2,1,H,19,4,6,0,11,14,5,2,3,5,0,0
+Tottenham,Wolves,0,3,A,12,6,6,3,11,7,5,3,2,2,0,0
+Tottenham,Everton,3,1,H,15,3,8,0,11,7,5,4,0,2,0,0
+Tottenham,Brentford,0,1,A,10,9,3,4,8,10,5,2,2,3,0,0
+Tottenham,Nottm Forest,2,1,H,11,13,3,5,15,18,7,4,2,2,0,0
+Tottenham,Luton Town,0,0,D,15,8,5,5,7,11,3,0,0,1,0,0
+Tottenham,Burnley,4,1,H,12,2,3,2,16,16,3,0,1,0,0,0
+Tottenham,Sheffield United,1,0,H,14,4,4,0,12,10,2,0,0,0,0,0
+Chelsea,Man City,5,1,H,14,17,5,5,8,9,3,6,2,1,0,0
+Chelsea,Arsenal,1,0,H,4,15,2,4,11,13,1,4,2,1,0,0
+Chelsea,Liverpool,4,0,H,10,10,5,2,14,19,3,5,2,2,0,0
+Chelsea,Aston Villa,4,2,H,16,10,4,3,9,13,3,3,2,2,0,0
+Chelsea,Tottenham,2,2,D,11,8,4,4,8,11,5,4,3,1,0,0
+Chelsea,Newcastle,4,2,H,14,10,6,2,10,13,3,2,2,2,0,0
+Chelsea,Man United,4,3,H,11,10,6,8,12,12,4,2,0,4,0,0
+Chelsea,West Ham,2,1,H,10,10,4,1,9,10,3,0,3,4,0,0
+Chelsea,Crystal Palace,1,1,D,12,5,5,0,13,7,4,5,1,0,0,0
+Chelsea,Brighton,1,5,A,12,10,2,3,5,5,4,5,2,1,0,0
+Chelsea,Bournemouth,2,1,H,12,8,6,1,12,10,4,2,1,1,0,0
+Chelsea,Fulham,1,1,D,15,5,6,3,13,12,5,2,0,4,0,0
+Chelsea,Wolves,2,0,H,12,8,5,8,5,9,6,2,3,3,0,0
+Chelsea,Everton,1,0,H,18,5,7,2,11,17,3,2,1,1,0,0
+Chelsea,Brentford,0,0,D,7,7,0,4,11,7,3,1,3,2,0,0
+Chelsea,Nottm Forest,1,0,H,15,5,9,1,8,7,1,0,3,3,0,0
+Chelsea,Luton Town,1,0,H,12,3,3,1,8,5,2,1,2,0,0,0
+Chelsea,Burnley,1,1,D,15,2,6,2,12,13,4,0,0,0,0,0
+Chelsea,Sheffield United,1,0,H,10,4,4,0,14,9,5,2,2,1,0,0
+Newcastle,Man City,7,2,H,14,17,3,5,7,11,3,6,0,0,0,0
+Newcastle,Arsenal,3,1,H,14,17,2,4,10,12,2,5,1,3,0,0
+Newcastle,Liverpool,0,1,A,5,11,1,4,11,14,1,2,1,0,0,0
+Newcastle,Aston Villa,4,1,H,7,7,2,3,13,6,3,2,2,5,0,0
+Newcastle,Tottenham,1,2,A,12,15,3,5,9,14,3,2,4,1,0,0
+Newcastle,Chelsea,2,2,D,11,10,5,4,12,12,3,3,4,3,0,0
+Newcastle,Man United,1,1,D,14,10,4,2,14,10,2,1,1,3,0,0
+Newcastle,West Ham,0,3,A,13,10,7,5,12,15,3,1,0,2,0,0
+Newcastle,Crystal Palace,1,2,A,11,8,3,2,15,12,3,2,0,1,0,0
+Newcastle,Brighton,0,0,D,13,7,4,0,12,8,4,3,2,3,0,0
+Newcastle,Bournemouth,1,1,D,13,9,5,5,7,12,2,4,1,0,0,0
+Newcastle,Fulham,1,1,D,11,7,3,2,13,9,2,2,1,4,0,0
+Newcastle,Wolves,3,1,H,16,2,7,0,11,12,2,4,0,2,0,0
+Newcastle,Everton,2,1,H,9,2,2,0,9,16,4,2,1,2,0,0
+Newcastle,Brentford,2,0,H,15,9,7,0,15,9,4,2,1,0,0,0
+Newcastle,Nottm Forest,0,1,A,6,2,1,0,13,4,3,2,3,3,0,0
+Newcastle,Luton Town,1,0,H,13,7,4,1,11,16,2,0,0,3,0,0
+Newcastle,Burnley,0,3,A,6,2,2,0,10,16,3,2,1,1,0,0
+Newcastle,Sheffield United,0,0,D,15,6,3,2,12,15,6,0,1,2,0,0
+Man United,Man City,2,0,H,6,13,2,5,11,7,2,5,2,2,0,0
+Man United,Arsenal,1,0,H,8,14,0,5,17,7,3,4,1,7,0,1
+Man United,Liverpool,2,2,D,13,13,4,4,7,13,4,4,1,1,0,0
+Man United,Aston Villa,2,0,H,11,9,2,5,15,10,0,5,1,2,0,0
+Man United,Tottenham,0,0,D,4,10,1,3,6,17,4,8,2,5,0,0
+Man United,Chelsea,1,1,D,12,8,0,3,12,13,5,2,2,2,0,0
+Man United,Newcastle,1,0,H,11,2,2,0,7,9,5,4,2,3,0,0
+Man United,West Ham,2,2,D,14,10,5,1,8,13,3,5,1,1,0,0
+Man United,Crystal Palace,0,2,A,15,15,6,5,12,14,2,5,4,1,0,0
+Man United,Brighton,1,4,A,9,10,1,2,13,14,2,3,1,3,0,0
+Man United,Bournemouth,2,1,H,14,7,4,3,11,16,1,2,1,1,0,0
+Man United,Fulham,3,1,H,9,6,1,0,14,7,5,1,1,2,0,0
+Man United,Wolves,1,0,H,11,6,6,4,7,13,5,1,0,1,1,0
+Man United,Everton,2,1,H,14,4,4,4,7,7,2,1,1,3,0,0
+Man United,Brentford,0,0,D,9,8,3,1,15,15,5,4,1,1,0,0
+Man United,Nottm Forest,2,0,H,8,6,6,3,8,17,3,1,1,3,0,1
+Man United,Luton Town,2,0,H,6,5,2,2,6,10,5,1,0,3,0,0
+Man United,Burnley,1,0,H,10,6,2,0,16,11,5,3,0,6,0,0
+Man United,Sheffield United,1,1,D,8,2,3,2,5,12,4,1,3,2,0,0
+West Ham,Man City,3,2,H,8,14,4,5,11,10,6,4,1,0,0,0
+West Ham,Arsenal,0,0,D,12,13,5,6,10,10,1,3,2,3,0,0
+West Ham,Liverpool,3,3,D,13,6,2,2,12,14,3,5,2,0,0,0
+West Ham,Aston Villa,1,1,D,10,15,3,6,8,11,3,1,1,0,0,0
+West Ham,Tottenham,1,0,H,10,11,0,6,15,5,5,5,0,3,0,0
+West Ham,Chelsea,1,1,D,7,8,0,4,13,11,3,1,1,1,0,0
+West Ham,Newcastle,2,1,H,13,9,5,3,4,11,3,5,0,3,0,0
+West Ham,Man United,2,0,H,12,2,3,1,14,10,0,3,1,1,0,0
+West Ham,Crystal Palace,1,2,A,9,12,3,7,15,13,4,3,1,3,0,0
+West Ham,Brighton,0,4,A,12,9,8,5,10,8,2,4,1,1,0,0
+West Ham,Bournemouth,2,0,H,10,6,6,1,14,13,4,1,2,1,1,0
+West Ham,Fulham,0,1,A,5,9,3,4,13,14,2,5,1,1,0,0
+West Ham,Wolves,1,1,D,6,9,3,2,9,13,2,2,0,6,0,0
+West Ham,Everton,0,0,D,13,4,1,2,7,14,5,3,0,4,0,0
+West Ham,Brentford,2,1,H,7,12,3,1,12,5,4,4,1,3,0,0
+West Ham,Nottm Forest,1,0,H,13,8,2,4,12,8,1,2,3,1,0,0
+West Ham,Luton Town,2,3,A,2,4,1,0,12,11,6,4,1,0,0,0
+West Ham,Burnley,1,1,D,11,7,5,1,10,12,2,3,2,5,0,0
+West Ham,Sheffield United,0,0,D,9,2,3,0,9,11,3,1,4,2,0,0
+Crystal Palace,Man City,1,1,D,6,14,3,3,9,9,2,4,1,1,1,0
+Crystal Palace,Arsenal,2,1,H,5,12,0,3,7,5,3,7,3,4,0,0
+Crystal Palace,Liverpool,0,2,A,11,12,6,3,5,9,5,4,0,2,0,0
+Crystal Palace,Aston Villa,2,1,H,2,13,0,5,7,12,1,3,0,4,0,0
+Crystal Palace,Tottenham,0,2,A,8,7,3,3,12,9,1,3,2,0,0,0
+Crystal Palace,Chelsea,4,1,H,8,6,1,0,11,11,0,0,1,2,0,0
+Crystal Palace,Newcastle,3,0,H,8,2,4,1,12,23,0,6,1,0,0,0
+Crystal Palace,Man United,1,0,H,6,8,0,4,9,8,2,4,1,2,0,0
+Crystal Palace,West Ham,2,0,H,12,8,3,0,12,12,3,1,2,4,0,0
+Crystal Palace,Brighton,1,2,A,6,7,0,1,13,10,3,3,0,0,0,0
+Crystal Palace,Bournemouth,0,1,A,8,8,0,2,17,10,4,4,4,0,0,0
+Crystal Palace,Fulham,0,1,A,11,7,6,0,8,10,2,1,2,2,0,0
+Crystal Palace,Wolves,1,1,D,10,6,6,0,12,12,3,4,3,0,0,0
+Crystal Palace,Everton,2,1,H,12,7,4,2,8,12,3,0,4,2,1,0
+Crystal Palace,Brentford,0,0,D,6,13,3,2,12,7,4,2,2,2,0,0
+Crystal Palace,Nottm Forest,0,0,D,3,2,0,1,14,10,2,3,1,1,0,0
+Crystal Palace,Luton Town,2,0,H,2,3,1,0,11,13,2,2,1,3,0,0
+Crystal Palace,Burnley,0,0,D,11,3,5,3,6,9,2,0,2,0,0,0
+Crystal Palace,Sheffield United,0,0,D,9,3,3,0,6,12,5,1,2,4,0,0
+Brighton,Man City,4,1,H,11,17,3,8,13,11,4,4,2,2,0,0
+Brighton,Arsenal,1,4,A,13,14,4,6,8,14,6,6,1,2,0,0
+Brighton,Liverpool,1,1,D,9,11,6,3,8,11,2,5,1,2,0,0
+Brighton,Aston Villa,2,1,H,11,8,3,2,10,12,2,5,0,3,0,0
+Brighton,Tottenham,1,0,H,10,12,2,4,14,11,2,5,1,1,0,0
+Brighton,Chelsea,1,1,D,12,7,4,1,5,9,4,0,0,3,0,0
+Brighton,Newcastle,0,0,D,7,3,1,1,10,10,2,4,1,3,0,0
+Brighton,Man United,1,2,A,9,11,4,2,15,8,3,2,1,6,1,0
+Brighton,West Ham,2,1,H,14,8,7,3,15,12,4,2,2,0,0,0
+Brighton,Crystal Palace,3,1,H,15,9,2,6,13,9,4,1,1,1,0,0
+Brighton,Bournemouth,0,0,D,13,8,4,0,10,13,3,2,0,1,0,0
+Brighton,Fulham,1,1,D,13,4,5,3,11,20,1,4,2,2,0,0
+Brighton,Wolves,4,1,H,12,3,6,3,14,8,0,3,0,0,0,0
+Brighton,Everton,3,0,H,13,8,3,5,14,12,3,3,1,2,0,0
+Brighton,Brentford,1,0,H,8,6,5,0,14,13,1,1,2,1,0,0
+Brighton,Nottm Forest,1,1,D,13,7,4,4,13,16,3,0,2,0,0,0
+Brighton,Luton Town,1,0,H,14,12,5,2,6,12,5,2,0,2,0,0
+Brighton,Burnley,0,1,A,11,8,2,5,9,18,4,0,1,1,0,1
+Brighton,Sheffield United,0,0,D,13,7,7,0,15,10,0,0,2,3,0,0
+Bournemouth,Man City,2,3,A,6,13,1,6,15,8,6,4,0,4,0,0
+Bournemouth,Arsenal,3,1,H,6,11,0,5,11,9,4,5,1,2,0,0
+Bournemouth,Liverpool,3,0,H,8,9,1,3,14,12,3,3,3,1,0,0
+Bournemouth,Aston Villa,2,1,H,10,2,5,0,10,18,2,3,2,0,0,0
+Bournemouth,Tottenham,2,0,H,7,10,3,4,5,15,3,6,4,3,0,1
+Bournemouth,Chelsea,2,0,H,13,11,1,4,9,12,1,3,0,1,0,0
+Bournemouth,Newcastle,0,1,A,2,7,0,2,8,12,3,2,4,0,0,0
+Bournemouth,Man United,0,0,D,15,9,4,4,6,12,3,3,0,2,0,0
+Bournemouth,West Ham,0,2,A,2,7,0,3,8,15,1,2,0,1,0,0
+Bournemouth,Crystal Palace,2,1,H,6,2,3,0,9,13,1,0,1,3,0,0
+Bournemouth,Brighton,4,1,H,13,2,5,0,8,16,2,1,2,2,0,0
+Bournemouth,Fulham,0,1,A,5,9,4,1,6,13,4,5,3,0,0,0
+Bournemouth,Wolves,0,0,D,10,14,0,4,12,12,3,0,0,2,0,0
+Bournemouth,Everton,2,0,H,10,9,4,5,10,15,3,2,1,1,0,0
+Bournemouth,Brentford,0,0,D,15,11,9,1,11,8,2,1,2,4,0,0
+Bournemouth,Nottm Forest,0,1,A,15,7,6,2,12,10,2,2,1,3,0,0
+Bournemouth,Luton Town,2,0,H,11,6,6,0,13,15,3,2,0,3,0,0
+Bournemouth,Burnley,1,0,H,13,7,3,0,8,10,3,2,4,2,0,0
+Bournemouth,Sheffield United,0,0,D,8,3,5,0,9,14,2,2,3,2,0,0
+Fulham,Man City,1,2,A,9,15,5,6,13,10,4,4,2,1,0,0
+Fulham,Arsenal,0,3,A,11,11,1,4,11,17,2,8,3,3,0,0
+Fulham,Liverpool,2,2,D,10,13,1,6,13,9,1,4,0,3,0,0
+Fulham,Aston Villa,1,2,A,6,10,2,2,6,17,5,3,0,3,0,0
+Fulham,Tottenham,1,1,D,12,10,3,3,9,7,2,4,0,0,0,0
+Fulham,Chelsea,3,1,H,14,5,4,2,14,10,2,0,4,5,0,0
+Fulham,Newcastle,1,2,A,7,12,3,3,14,10,2,2,0,1,0,0
+Fulham,Man United,0,0,D,12,6,4,3,8,11,1,1,1,1,0,0
+Fulham,West Ham,1,0,H,10,11,4,3,11,11,3,2,5,1,0,0
+Fulham,Crystal Palace,1,1,D,7,8,2,0,12,14,2,3,1,1,0,0
+Fulham,Brighton,0,0,D,8,8,2,0,9,12,3,3,2,1,0,0
+Fulham,Bournemouth,5,0,H,13,3,2,0,14,13,2,2,0,1,0,0
+Fulham,Wolves,2,0,H,8,8,5,2,10,14,1,4,0,1,0,1
+Fulham,Everton,1,0,H,8,5,0,1,12,11,4,1,3,1,0,0
+Fulham,Brentford,1,0,H,7,11,4,4,6,11,3,3,1,3,0,0
+Fulham,Nottm Forest,4,0,H,8,8,5,4,12,13,2,2,2,3,0,0
+Fulham,Luton Town,2,0,H,9,10,1,0,11,14,1,3,1,1,0,0
+Fulham,Burnley,0,1,A,13,6,2,2,13,16,4,3,2,1,0,0
+Fulham,Sheffield United,1,0,H,11,8,2,0,9,14,4,2,0,1,0,1
+Wolves,Man City,3,1,H,10,8,4,4,12,11,3,5,1,0,0,0
+Wolves,Arsenal,1,1,D,14,16,4,3,12,12,3,5,2,3,0,0
+Wolves,Liverpool,1,1,D,6,14,2,3,8,17,3,2,3,2,0,0
+Wolves,Aston Villa,1,1,D,13,11,3,3,11,13,0,5,2,0,0,1
+Wolves,Tottenham,1,0,H,12,10,4,2,14,11,2,1,0,2,0,0
+Wolves,Chelsea,1,0,H,5,8,5,4,13,7,1,0,2,1,1,0
+Wolves,Newcastle,2,1,H,11,7,5,7,10,13,1,3,3,3,0,0
+Wolves,Man United,2,0,H,5,5,2,2,7,15,3,1,1,1,0,0
+Wolves,West Ham,0,1,A,7,6,1,5,9,12,2,2,2,3,0,0
+Wolves,Crystal Palace,0,3,A,9,5,1,0,14,14,3,3,0,1,0,0
+Wolves,Brighton,0,4,A,7,12,2,4,14,9,5,1,2,0,0,0
+Wolves,Bournemouth,0,1,A,4,2,1,0,16,15,5,1,2,2,0,0
+Wolves,Fulham,0,2,A,8,9,5,3,10,15,0,2,2,2,1,0
+Wolves,Everton,1,1,D,8,9,0,3,14,11,1,1,0,2,0,0
+Wolves,Brentford,0,0,D,9,6,0,2,10,14,1,4,0,0,0,0
+Wolves,Nottm Forest,0,1,A,15,3,4,0,12,12,4,0,1,3,0,0
+Wolves,Luton Town,2,0,H,8,2,1,0,11,10,3,0,1,0,0,0
+Wolves,Burnley,0,2,A,10,5,3,1,9,7,4,3,2,2,1,0
+Wolves,Sheffield United,2,1,H,13,5,5,1,6,16,1,2,1,2,0,0
+Everton,Man City,2,1,H,7,9,2,7,12,11,4,5,0,4,0,0
+Everton,Arsenal,0,1,A,6,14,0,2,5,10,5,5,1,0,0,0
+Everton,Liverpool,0,1,A,7,6,0,0,7,5,3,5,1,2,0,0
+Everton,Aston Villa,1,2,A,7,14,1,4,9,8,3,7,0,1,0,0
+Everton,Tottenham,0,1,A,5,6,2,2,7,9,4,4,3,1,0,0
+Everton,Chelsea,1,1,D,10,11,5,2,9,6,4,5,2,2,0,1
+Everton,Newcastle,2,1,H,10,9,7,5,9,12,2,1,1,1,0,0
+Everton,Man United,0,1,A,5,8,3,4,9,12,4,3,2,1,0,0
+Everton,West Ham,1,1,D,4,8,3,4,3,18,3,2,3,0,0,0
+Everton,Crystal Palace,0,0,D,6,4,3,1,14,13,1,3,2,2,0,0
+Everton,Brighton,0,1,A,10,11,4,6,8,13,2,4,0,3,0,0
+Everton,Bournemouth,0,0,D,9,7,0,4,8,12,2,3,1,3,0,0
+Everton,Fulham,0,0,D,6,8,4,3,10,14,1,3,2,3,0,0
+Everton,Wolves,1,0,H,6,10,3,0,11,11,0,3,0,1,0,0
+Everton,Brentford,2,0,H,11,8,1,0,6,13,4,5,2,1,0,0
+Everton,Nottm Forest,0,3,A,8,9,5,4,13,13,1,3,1,1,0,0
+Everton,Luton Town,1,1,D,7,2,3,0,13,12,3,0,1,3,0,0
+Everton,Burnley,0,0,D,4,2,0,1,10,13,3,2,0,4,0,0
+Everton,Sheffield United,0,0,D,7,2,1,1,12,9,1,3,3,2,0,0
+Brentford,Man City,5,5,D,8,14,3,5,15,7,0,2,4,2,0,0
+Brentford,Arsenal,0,0,D,10,14,1,6,15,7,3,4,1,2,0,0
+Brentford,Liverpool,0,1,A,7,9,3,3,11,14,2,5,2,1,0,0
+Brentford,Aston Villa,1,1,D,5,15,0,7,11,9,3,5,3,1,0,0
+Brentford,Tottenham,1,1,D,9,10,2,6,12,15,2,5,2,0,0,0
+Brentford,Chelsea,0,0,D,8,10,4,1,11,5,5,3,0,0,0,0
+Brentford,Newcastle,0,1,A,8,9,6,2,16,10,4,2,1,1,0,0
+Brentford,Man United,2,2,D,5,7,0,5,10,12,7,2,4,1,0,0
+Brentford,West Ham,1,1,D,9,9,4,7,10,9,3,1,2,0,0,0
+Brentford,Crystal Palace,2,0,H,6,6,3,0,12,8,4,1,4,1,0,1
+Brentford,Brighton,2,1,H,7,5,0,0,10,12,4,4,0,0,0,0
+Brentford,Bournemouth,2,1,H,13,5,4,4,10,13,3,5,2,3,0,0
+Brentford,Fulham,2,1,H,9,4,7,3,11,11,3,3,1,2,0,0
+Brentford,Wolves,0,1,A,9,11,4,2,11,11,1,3,2,1,0,0
+Brentford,Everton,3,0,H,7,7,6,6,10,9,4,1,0,1,1,0
+Brentford,Nottm Forest,1,1,D,5,7,3,3,8,12,1,1,2,5,0,0
+Brentford,Luton Town,0,1,A,6,2,2,1,5,9,7,1,1,1,0,0
+Brentford,Burnley,0,0,D,9,5,3,0,12,6,0,3,2,1,0,0
+Brentford,Sheffield United,0,1,A,13,3,6,0,12,9,3,1,2,1,0,0
+Nottm Forest,Man City,0,1,A,6,14,2,6,13,8,3,3,0,0,0,0
+Nottm Forest,Arsenal,0,4,A,5,10,4,2,8,12,3,4,3,0,0,0
+Nottm Forest,Liverpool,2,2,D,7,14,1,5,8,13,2,5,1,1,0,0
+Nottm Forest,Aston Villa,1,1,D,5,10,1,6,18,15,1,3,1,1,0,0
+Nottm Forest,Tottenham,1,2,A,9,14,1,5,12,10,1,6,2,2,0,0
+Nottm Forest,Chelsea,1,1,D,2,6,2,3,9,8,0,3,2,1,0,0
+Nottm Forest,Newcastle,1,2,A,9,9,0,3,14,10,4,5,3,4,0,0
+Nottm Forest,Man United,2,1,H,10,2,6,2,9,13,2,4,1,2,0,0
+Nottm Forest,West Ham,1,1,D,3,10,3,2,12,10,4,3,1,4,0,0
+Nottm Forest,Crystal Palace,0,0,D,6,7,0,2,8,15,1,4,2,2,0,0
+Nottm Forest,Brighton,1,0,H,13,9,3,1,11,12,5,4,0,3,0,0
+Nottm Forest,Bournemouth,0,0,D,6,9,0,3,13,21,3,1,0,1,0,0
+Nottm Forest,Fulham,0,0,D,10,11,3,6,10,11,2,3,1,1,0,0
+Nottm Forest,Wolves,3,0,H,7,7,2,1,10,7,5,0,1,3,0,0
+Nottm Forest,Everton,2,0,H,9,7,4,7,17,9,4,2,1,0,0,1
+Nottm Forest,Brentford,0,3,A,2,7,2,2,13,13,2,2,0,2,0,0
+Nottm Forest,Luton Town,0,1,A,9,4,0,0,5,8,2,2,3,1,0,0
+Nottm Forest,Burnley,0,2,A,11,6,7,2,16,18,0,2,0,1,0,0
+Nottm Forest,Sheffield United,1,1,D,7,2,0,0,6,17,2,1,1,3,0,0
+Luton Town,Man City,1,4,A,7,16,2,3,11,9,5,5,0,1,0,0
+Luton Town,Arsenal,2,2,D,2,11,0,3,13,9,2,4,0,5,0,0
+Luton Town,Liverpool,3,0,H,8,14,1,3,9,13,3,4,3,0,0,0
+Luton Town,Aston Villa,0,2,A,3,11,1,0,11,9,0,4,1,2,0,0
+Luton Town,Tottenham,2,0,H,4,7,2,0,9,9,3,6,1,1,0,0
+Luton Town,Chelsea,0,1,A,8,10,1,0,13,12,2,2,1,0,0,0
+Luton Town,Newcastle,0,1,A,4,4,2,2,9,10,2,3,2,2,0,0
+Luton Town,Man United,0,0,D,9,7,4,1,8,14,1,3,1,1,0,0
+Luton Town,West Ham,0,0,D,10,8,4,1,12,17,1,5,0,3,0,0
+Luton Town,Crystal Palace,2,0,H,9,8,5,2,9,7,3,3,0,2,0,0
+Luton Town,Brighton,0,0,D,4,5,0,0,6,18,4,2,3,0,0,0
+Luton Town,Bournemouth,0,0,D,5,9,2,5,12,7,5,3,1,2,0,0
+Luton Town,Fulham,0,0,D,4,8,0,4,14,13,4,3,2,2,0,0
+Luton Town,Wolves,0,0,D,10,5,3,3,13,12,2,2,4,1,0,0
+Luton Town,Everton,0,1,A,6,9,0,3,9,11,0,2,2,2,0,0
+Luton Town,Brentford,0,1,A,7,4,2,3,6,9,0,3,0,0,0,0
+Luton Town,Nottm Forest,1,0,H,4,4,0,0,9,14,0,2,1,3,0,0
+Luton Town,Burnley,0,0,D,2,5,1,2,11,15,1,3,1,1,0,0
+Luton Town,Sheffield United,1,0,H,4,4,1,0,3,8,3,3,1,2,0,0
+Burnley,Man City,0,2,A,7,16,7,1,12,10,1,4,3,3,1,0
+Burnley,Arsenal,1,0,H,5,8,5,0,14,7,2,4,1,2,0,0
+Burnley,Liverpool,1,1,D,7,12,0,4,6,15,1,6,0,1,0,0
+Burnley,Aston Villa,0,1,A,5,4,0,0,11,8,3,4,2,2,0,0
+Burnley,Tottenham,0,1,A,2,12,1,5,3,10,1,2,0,3,0,0
+Burnley,Chelsea,1,0,H,12,12,4,3,15,15,0,5,0,1,0,0
+Burnley,Newcastle,2,1,H,9,7,4,4,11,10,1,4,1,0,0,0
+Burnley,Man United,1,0,H,8,2,5,2,11,13,2,2,1,0,0,0
+Burnley,West Ham,1,1,D,7,4,2,0,4,16,3,3,1,1,0,0
+Burnley,Crystal Palace,3,0,H,2,6,0,0,16,14,1,3,1,1,0,0
+Burnley,Brighton,1,0,H,4,6,3,0,8,10,3,3,1,2,0,0
+Burnley,Bournemouth,3,0,H,3,6,0,4,16,17,4,2,1,3,0,0
+Burnley,Fulham,1,1,D,6,3,2,3,10,14,0,3,1,6,0,0
+Burnley,Wolves,1,0,H,5,5,0,0,8,12,0,2,3,2,0,0
+Burnley,Everton,0,1,A,9,10,2,3,8,13,3,0,1,2,0,0
+Burnley,Brentford,0,2,A,7,6,5,0,10,14,2,0,2,3,0,0
+Burnley,Nottm Forest,2,0,H,5,4,2,1,10,6,0,2,3,1,0,0
+Burnley,Luton Town,1,1,D,6,6,0,3,17,8,1,2,3,2,0,0
+Burnley,Sheffield United,0,1,A,10,7,3,2,10,15,0,0,2,1,0,0
+Sheffield United,Man City,3,1,H,9,12,1,5,11,14,2,2,2,1,0,0
+Sheffield United,Arsenal,2,3,A,5,9,0,1,5,7,1,7,0,1,0,0
+Sheffield United,Liverpool,0,1,A,6,12,1,3,12,11,1,4,1,2,0,0
+Sheffield United,Aston Villa,2,0,H,5,7,3,3,12,10,2,3,1,0,0,0
+Sheffield United,Tottenham,0,1,A,3,8,0,0,4,11,2,4,1,2,0,0
+Sheffield United,Chelsea,0,1,A,3,9,1,1,11,7,0,4,3,0,0,0
+Sheffield United,Newcastle,1,1,D,2,8,0,3,6,10,3,2,0,2,0,0
+Sheffield United,Man United,0,0,D,3,13,0,10,9,12,1,2,1,1,0,0
+Sheffield United,West Ham,2,0,H,8,4,4,1,15,9,6,0,1,3,0,0
+Sheffield United,Crystal Palace,0,0,D,2,7,1,3,16,5,1,4,1,1,0,0
+Sheffield United,Brighton,2,0,H,2,9,0,1,15,6,1,2,0,3,0,0
+Sheffield United,Bournemouth,0,1,A,11,4,0,2,11,13,2,5,1,1,0,0
+Sheffield United,Fulham,1,1,D,2,6,0,4,5,13,0,4,2,2,0,0
+Sheffield United,Wolves,0,1,A,4,2,0,0,9,9,0,2,1,0,0,0
+Sheffield United,Everton,1,1,D,8,2,3,0,6,10,3,2,3,1,0,0
+Sheffield United,Brentford,0,1,A,2,2,1,2,6,15,2,4,1,1,0,0
+Sheffield United,Nottm Forest,1,0,H,5,2,0,0,8,17,2,2,1,1,0,0
+Sheffield United,Luton Town,0,1,A,7,2,5,1,12,12,0,0,4,0,0,0
+Sheffield United,Burnley,0,1,A,7,2,2,0,19,12,0,3,2,2,0,0
